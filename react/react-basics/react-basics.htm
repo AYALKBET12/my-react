@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+   <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+    <script type="text/babel">
+        const button = <button> hello </button>;
+        const paragraph = <p>paragraph of text</p>;
+
+        const div = (
+            <div>dj
+                <button>hello</button>
+                <p>paragraph of text (3+4)</p>
+                </div>
+        );
+
+        const container = document.querySelector('js-container')
+        ReactDOM.createRoot(container).render(div);
+    </script>
+</body>
+</html>
